@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css">
+
+</head>
+
+<body class="bg-black text-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-danger py-2 fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger fs-4 me-5" href="#">Aaron</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-5">
+          <li class="nav-item"><a class="nav-link text-light fs-6" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-light fs-6" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link text-light fs-6" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link text-light fs-6" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link text-light fs-6" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero d-flex align-items-center min-vh-100 position-relative" style="margin-top: 56px;">
+
+    <div class="hero-overlay position-absolute w-100 h-100"
+      style="background: rgba(0,0,0,0.6); top:0; left:0; z-index:1;"></div>
+
+    <div class="container text-light position-relative" style="z-index:2;">
+      <div class="row min-vh-100" style="padding-top: 150px;">
+        <div class="col-md-7 position-relative margin-top:-50px">
+          <span class="badge bg-danger mb-3">2nd Year BSIT Student</span>
+          <h1 class="display-5 fw-bold">
+            Hi, I'm <span class="text-danger">Aaron Paul</span>
+          </h1>
+
+          <!-- GIF-->
+          <img
+            src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHl5YWhtYngzaThsb3JhZ2hpb2lmamJxYXAyZDI5b3Q5dmc5YW5jZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif"
+            alt="Portfolio Animation" class="position-absolute start-100 top-0 btn btn-outline-danger" style="width: 80%;">
+
+          <p class="lead text-secondary">
+            Beginner Back-end & Front-end Developer
+          </p>
+          <a href="#projects" class="btn btn-danger btn-lg">
+            View Projects
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--Background Img-->
+  <div class=" hero-bg position-absolute w-100 h-100"
+    style="background: url('asset/opera-gx-3840-x-2160-rnin7oqk7hqb42sq_kaze_remove_watermark.png') center/cover no-repeat; top:0; left:0; z-index:0; filter: brightness(100%);">
+  </div>
+
+
+
+
+
+
+  <!-- ABOUT -->
+  <section id="about" class="py-5 bg-dark">
+    <div class="container">
+      <div class="row align-items-center g-4">
+
+
+        <div class="col-md-7 order-2 order-md-1">
+          <h2 class="fw-bold text-danger mb-3">About Me</h2><br>
+          Hi, I'm <strong class="text-light">Aaron Paul</strong> a Bachelor of Science in Information
+          Technology
+          student currently in my second year.
+          I am building a strong foundation in web development, focusing on HTML, CSS, Bootstrap, and
+          JavaScript to
+          create responsive and user-friendly interfaces.
+          </p>
+          <a href="biography.html" class="btn btn-outline-danger">
+            Read More
+          </a>
+        </div>
+
+
+        <div class="col-md-5 order-1 order-md-2 d-flex justify-content-md-end justify-content-center">
+          <img src="in_photos__the_best_dingdong_dantes_memes_pingpong_dantes__1578366896.png" alt="Aaron Paul"
+            class="img-fluid rounded shadow border border-danger" style="width: 100%;
+       max-height: 450px;
+       object-fit: cover;
+       object-position: top;">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4 text-danger">Skills</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Java -->
+        <div class="col-md-4 col-lg-3">
+          <div class="card bg-dark shadow h-100" style="border-top:4px solid #dc3545;">
+            <div class="card-body">
+              <i class="bi bi-filetype-java fs-1" style="color:#dc3545;"></i>
+              <h5 class="mt-2">Java</h5>
+              <button class="btn btn-sm mt-2" style="color:#dc3545; border:1px solid #dc3545;" data-bs-toggle="modal"
+                data-bs-target="#javaModal">
+                View More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Python -->
+        <div class="col-md-4 col-lg-3">
+          <div class="card bg-dark shadow h-100" style="border-top:4px solid #facc15;">
+            <div class="card-body">
+              <i class="bi bi-filetype-py fs-1" style="color:#facc15;"></i>
+              <h5 class="mt-2">Python</h5>
+              <button class="btn btn-sm mt-2" style="color:#facc15; border:1px solid #facc15;" data-bs-toggle="modal"
+                data-bs-target="#pythonModal">
+                View More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- HTML -->
+        <div class="col-md-4 col-lg-3">
+          <div class="card bg-dark shadow h-100" style="border-top:4px solid #ff6a00;">
+            <div class="card-body">
+              <i class="bi bi-filetype-html fs-1" style="color:#ff6a00;"></i>
+              <h5 class="mt-2">HTML</h5>
+              <button class="btn btn-sm mt-2" style="color:#ff6a00; border:1px solid #ff6a00;" data-bs-toggle="modal"
+                data-bs-target="#htmlModal">
+                View More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CSS -->
+        <div class="col-md-4 col-lg-3">
+          <div class="card bg-dark shadow h-100" style="border-top:4px solid #3b82f6;">
+            <div class="card-body">
+              <i class="bi bi-filetype-css fs-1" style="color:#3b82f6;"></i>
+              <h5 class="mt-2">CSS</h5>
+              <button class="btn btn-sm mt-2" style="color:#3b82f6; border:1px solid #3b82f6;" data-bs-toggle="modal"
+                data-bs-target="#cssModal">
+                View More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="col-md-4 col-lg-3">
+          <div class="card bg-dark shadow h-100" style="border-top:4px solid #8b5cf6;">
+            <div class="card-body">
+              <i class="bi bi-bootstrap fs-1" style="color:#8b5cf6;"></i>
+              <h5 class="mt-2">Bootstrap</h5>
+              <button class="btn btn-sm mt-2" style="color:#8b5cf6; border:1px solid #8b5cf6;" data-bs-toggle="modal"
+                data-bs-target="#bootstrapModal">
+                View More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="col-md-4 col-lg-3">
+          <div class="card bg-dark shadow h-100" style="border-top:4px solid #facc15;">
+            <div class="card-body">
+              <i class="bi bi-filetype-js fs-1" style="color:#facc15;"></i>
+              <h5 class="mt-2">JavaScript</h5>
+              <button class="btn btn-sm mt-2" style="color:#facc15; border:1px solid #facc15;" data-bs-toggle="modal"
+                data-bs-target="#jsModal">
+                View More
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS -->
+  <!-- Java -->
+  <div class="modal fade" id="javaModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-danger">
+          <h5 class="modal-title">Java</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>My first Language to learn with it I have hands-on experience developing several Java-based
+            applications
+            during my coursework.
+            These projects helped me strengthen my understanding of coding world.
+            Through these projects, I gained practical experience in designing user-friendly systems and
+            implementing
+            functionalities.</p>
+          <ul>
+            <li>Inventory Management System</li>
+            <li>Hospital Management System</li>
+            <li>Movie Reservation System</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Python -->
+  <div class="modal fade" id="pythonModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-warning">
+          <h5 class="modal-title">Python</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>Python my Second Language I have learn I have used Python to build practical applications that
+            automate
+            tasks and monitor processes.
+            These projects have enhanced my skills in scripting, data processing, and interface design,
+            providing me
+            with a solid foundation for real-world programming.</p>
+          <ul>
+            <li>Laundry and Monitoring System</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HTML -->
+  <div class="modal fade" id="htmlModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-warning">
+          <h5 class="modal-title">HTML</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>HTML my 3rd langugage to currently learning .</p>
+          <ul>
+            <li>Portfolio</li>
+            <li>Realstate Management System(on Progress)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CSS -->
+  <div class="modal fade" id="cssModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-primary">
+          <h5 class="modal-title">CSS</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>Currently learning how to design clean and provide modern interfaces using CSS.</p>
+          <ul>
+            <li>Flexbox & Grid</li>
+            <li>Dark UI themes</li>
+            <li>Animations & transitions(basic)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap -->
+  <div class="modal fade" id="bootstrapModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header" style="border-color:#8b5cf6;">
+          <h5 class="modal-title">Bootstrap</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>Utilizing Bootsrap to rapidly build responsive layouts.</p>
+          <ul>
+            <li>Portfolio</li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <div class="modal fade" id="jsModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-warning">
+          <h5 class="modal-title">JavaScript</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-secondary">
+          <p>Javascript taught me how to add interactivity and logic to web applications.</p>
+          <ul>
+            <li>DOM manipulation</li>
+            <li>Form validation</li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-5 bg-dark">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4 text-danger">Projects</h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-4">
+          <div class="card bg-dark shadow h-100 border-top border-danger">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.uRhRA8l0PeiaWEBMkk0UrgHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3"
+              class="card-img-top" style="object-fit: cover; height: 250px;">
+            <div class="card-body">
+              <h5 class="card-title text-light">Inventory Management System</h5>
+              <p class="card-text text-secondary">
+                Java project to manage products, stock levels, and reports for small businesses.
+              </p>
+              <a href="#" class="btn btn-danger btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card bg-dark shadow h-100 border-top border-warning">
+            <img src="asset/Screenshot 2025-12-09 191704.png" card-img-top" style="object-fit: cover; height: 250px;">
+            <div class="card-body">
+              <h5 class="card-title text-light">Laundry & Monitoring System</h5>
+              <p class="card-text text-secondary">
+                Python project to track customer orders, automate laundry tasks, and generate monitoring
+                reports.
+              </p>
+              <a href="#" class="btn btn-warning btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card bg-dark shadow h-100 border-top border-info">
+            <img
+              src="https://th.bing.com/th/id/R.7420eecae7e8966fb72fc8e49ac2238c?rik=uoTGZiuock3eJQ&riu=http%3a%2f%2fnoahapplication.com%2fimages%2farticle_banner%2frealty_banner%2freal_estate_management_system_1.png&ehk=%2fexUfS4qY2fsQmY0QQmGGqEXdlXzirVUYfQVde44K40%3d&risl=&pid=ImgRaw&r=0"
+              class="card-img-top" style="object-fit: cover; height: 250px;">
+            <div class="card-body">
+              <h5 class="card-title text-light">Realstate Mangement</h5>
+              <p class="card-text text-secondary">
+                On progress.
+              </p>
+              <a href="#" class="btn btn-info btn-sm">View</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="py-5 bg-black">
+    <div class="container text-center">
+      <h2 class="fw-bold text-danger mb-3">Contact Me</h2>
+      <p class="text-secondary"><i class="bi bi-envelope"></i> apb.1@yahoo.com</p>
+      <p class="text-secondary"><i class="bi bi-phone"></i> +63 997 208 8600</p>
+    </div>
+  </section>
+
+
+  <footer class="bg-black text-secondary text-center py-3 border-top border-danger">
+    © 2026 Aaron Paul Portfolio
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+
+.navbar-nav .nav-link {
+    transition: all 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+    color: #ff4c4c;
+    text-decoration: underline;
+}
+
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+.hero h1 span {
+    background: linear-gradient(90deg, #ff0000, #ff9900);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    animation: slideInLeft 1s ease-out forwards;
+}
+
+.hero p {
+    animation: fadeInUp 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+.hero .btn {
+    animation: fadeInUp 1s ease-out forwards;
+    animation-delay: 0.8s;
+}
+
+
+.hero .btn-danger {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.hero .btn-danger:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff4c4c;
+}
+
+
+.hero-bg {
+    animation: zoomBackground 20s linear infinite;
+}
+@keyframes zoomBackground {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #111;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 0, 0, 0.4);
+}
+
+
+.card i {
+    transition: transform 0.3s, color 0.3s;
+}
+.card:hover i {
+    transform: scale(1.2);
+}
+
+
+.card .btn {
+    transition: all 0.3s;
+}
+.card .btn:hover {
+    background-color: #ff4c4c !important;
+    color: #fff !important;
+}
+
+
+.modal-content {
+    border-radius: 15px;
+    border: 1px solid #ff4c4c;
+    background-color: #111;
+    color: #fff;
+    transition: transform 0.3s, opacity 0.3s;
+}
+.modal.fade .modal-dialog {
+    transform: translateY(-50px);
+    opacity: 0;
+    transition: all 0.4s ease-out;
+}
+.modal.show .modal-dialog {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+
+.card-img-top {
+    transition: transform 0.4s ease;
+}
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+
+h2.fw-bold {
+    display: inline-block;
+    position: relative;
+    margin-bottom: 1rem;
+}
+h2.fw-bold::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 3px;
+    margin-top: 5px;
+    background: linear-gradient(90deg, #ff0000, #ff9900);
+    border-radius: 2px;
+}
+
+
+footer {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .card .btn {
+        font-size: 0.8rem;
+    }
+}
